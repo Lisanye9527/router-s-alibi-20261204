@@ -16,3 +16,5 @@ python3 main.py
 ```
 
 The program prints the line and also writes it to `/output/entry.txt`.
+
+The line is 94 characters, inside the competition gate of 1–140 characters.
